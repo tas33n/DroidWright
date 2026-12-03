@@ -461,6 +461,8 @@ class AutomationAccessibilityService : AccessibilityService() {
 
     fun pressHome(): Boolean = performGlobalAction(GLOBAL_ACTION_HOME)
 
+    fun pressRecents(): Boolean = performGlobalAction(GLOBAL_ACTION_RECENTS)
+
     override fun onAccessibilityEvent(event: AccessibilityEvent?) {
         // Service is active when it receives events
         // This helps ensure the service stays connected

@@ -127,6 +127,7 @@ fun createDroidWrightApi(
                 return when (normalized) {
                     "BACK" -> instance?.pressBack() ?: false
                     "HOME" -> instance?.pressHome() ?: false
+                    "RECENTS" -> instance?.pressRecents() ?: false
                     else -> false
                 }
             }
