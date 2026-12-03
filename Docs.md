@@ -419,6 +419,7 @@ Presses a system key.
 ```javascript
 ctx.device.press("BACK");  // Back button
 ctx.device.press("HOME");  // Home button
+ctx.device.press("RECENTS");  // Recents button
 ```
 
 #### `device.getClipboard(): string`
